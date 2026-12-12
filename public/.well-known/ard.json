@@ -1,0 +1,19 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:kinetic:detailing",
+      "displayName": "KINETIC — послуги студії",
+      "type": "application/ld+json",
+      "data": {
+        "name": "KINETIC — послуги студії",
+        "@context": "https://schema.org",
+        "description": "Полірування, керамічне покриття, хімчистка й антигравійна плівка для авто та мото. Вартість і час роботи залежать від типу транспорту.",
+        "@type": "Service"
+      },
+      "representativeQueries": [
+        "Які послуги пропонує KINETIC?",
+        "Як розрахувати ціну детейлінгу?"
+      ]
+    }
+  ]
+}
